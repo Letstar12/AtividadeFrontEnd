@@ -1,0 +1,36 @@
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Cadastro</title>
+<link rel="stylesheet" href="stlyes.css">
+</head>
+
+<body>
+
+<h2>Cadastro</h2>
+
+<form id="form">
+    <input type="text" id="nome" placeholder="Nome">
+    <input type="email" id="email" placeholder="Email">
+    <button>Cadastrar</button>
+</form>
+
+<p id="msg"></p>
+
+<script>
+document.getElementById("form").onsubmit = function(e) {
+    e.preventDefault();
+
+    let nome = document.getElementById("nome").value;
+    let email = document.getElementById("email").value;
+
+    if (nome === "" || email === "") {
+        msg.innerText = "Preencha tudo!";
+    } else {
+        msg.innerText = "Cadastrado!";
+    }
+}
+</script>
+
+</body>
+</html>
